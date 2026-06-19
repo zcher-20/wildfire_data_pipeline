@@ -1,0 +1,54 @@
+{
+  "generated_at_utc": "2026-06-19T02:47:58.491246+00:00",
+  "pipeline_version": "1.0.0",
+  "inputs": [
+    {
+      "file": "part-016.parquet",
+      "sha256": "7d5112e0a02280590be8f841e0358c9d50a2dcfeee98d6c464df25284f1d9fd3",
+      "size_bytes": 11206249
+    },
+    {
+      "file": "part-017.parquet",
+      "sha256": "ac01d949492502605eb8ff8a9a5b46ca3cc30d0073db72a70eefd40ab3b829b5",
+      "size_bytes": 11163485
+    },
+    {
+      "file": "part-018.parquet",
+      "sha256": "ab8a80e64d22cb5186152b2ed3a745a5597abece0604dc22111f15a00b1b7ba2",
+      "size_bytes": 11184481
+    },
+    {
+      "file": "part-019.parquet",
+      "sha256": "373449893d3043b266805353c4d9b4b9e96f733fc7e279b553b060a4477da17f",
+      "size_bytes": 11155138
+    }
+  ],
+  "raw_row_count": 186906,
+  "clean_row_count": 186906,
+  "rows_dropped": 0,
+  "label_counts_is_fire": {
+    "1": 93533,
+    "0": 93373
+  },
+  "ml_split_counts": {
+    "train": 152070,
+    "validation": 20364,
+    "test": 14472
+  },
+  "schema": {
+    "n_columns": 281
+  },
+  "validation_summary": {
+    "total_null_cells_raw": 0,
+    "duplicate_row_ids_raw": 0,
+    "fully_duplicate_rows_raw": 0,
+    "unparseable_dates_raw": 0
+  },
+  "output": {
+    "file": "wildfire_features_clean.parquet",
+    "sha256": "080479ebb4963cc8c63a8e3d3352fc6ef944cd621bc697c19eb36abbd56ec096",
+    "size_bytes": 47227402,
+    "n_rows": 186906,
+    "n_columns": 293
+  }
+}

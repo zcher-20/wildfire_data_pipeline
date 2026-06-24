@@ -3,7 +3,7 @@
 This repository implements the **data phase** of the MLOps lifecycle for a wildfire-risk
 prediction dataset (assigned Parquet shards `part-016.parquet` – `part-019.parquet`).
 It covers ingestion, schema validation, data quality checks, preprocessing/feature
-engineering, versioning, and reporting — all driven by a single reproducible script.
+engineering, versioning, and reporting.
 
 ## Dataset
 
